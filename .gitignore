@@ -1,0 +1,6 @@
+datasets/
+venv/
+__pycache__/
+*.pyc
+disease_dataset_cropped/
+*.pkl
